@@ -12,7 +12,7 @@ double averageGPA(const double gpas[], int size);
 // TODO: implement addStudent
 void addStudent(char* name, double gpa, char* names[], double gpas[], int& size, int capacity) {
     if (size == capacity) throw "List full";
-    names[size] = new char[strlen(name) + 1];
+    names[size] = new char[std::strlen(name) + 1];
     std::strcpy(names[size], name);
     gpas[size] = gpa;
     ++size;
